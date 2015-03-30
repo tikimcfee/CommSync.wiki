@@ -30,5 +30,5 @@
 
 ####-(IBAction)editMode:id
 * alternates the page between editable mode and view mode
-** asdf
+    * asdfasd
 * When the view is returned to view mode all changes are saved to the sourceTask
