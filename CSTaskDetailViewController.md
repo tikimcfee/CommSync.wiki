@@ -37,3 +37,41 @@
 * sets all other color buttons alpha to .25
 * sets priority color label to red
 * sets priority color text to "High Priority"
+
+####-(IBAction) setYellow:id
+* sets yellow button's alpha to 1
+* sets all other color buttons alpha to .25
+* sets priority color label to yellow
+* sets priority color text to "Med Priority"
+
+####-(IBAction) setGreen:id
+* sets green button's alpha to 1
+* sets all other color buttons alpha to .25
+* sets priority color label to green
+* sets priority color text to "low Priority"
+
+####-(IBAction) addPicture:id
+* brings user to camera controls
+* changes image picker to allow editing
+
+####-(IBAction)playAudio:id
+* if view is in view mode play audioData
+
+####-(void) configureAVAudioSession
+* Creates new audio session
+* activates audio session
+
+
+####-(void) prepareForSegue: UIStoryboardSegue, id
+* if "pictureTable" set picture header with current header
+* if "commentSegue" send sourceTask to SlackTextViewController
+* if "CSAudioPlotViewController2" set audio recorder and file name for sourceTask
+
+####-(void)didFinishPickingMediaWithInfo: NSDictionary
+* add image from imagePicker to transientTask
+* save transient task images
+* reload table view
+* dismiss imagePicker
+
+####-(void) displayPriority
+* sets color and text of priority info on the screen
