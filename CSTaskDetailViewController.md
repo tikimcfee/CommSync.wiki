@@ -30,5 +30,10 @@
 
 ####-(IBAction)editMode:id
 * alternates the page between editable mode and view mode
-    * asdfasd
 * When the view is returned to view mode all changes are saved to the sourceTask
+
+####-(IBAction) setRed:id
+* sets red button's alpha to 1
+* sets all other color buttons alpha to .25
+* sets priority color label to red
+* sets priority color text to "High Priority"
