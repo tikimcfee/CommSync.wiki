@@ -1,0 +1,1 @@
+###The Slack View Controller is responsible for the creation of any message type data. This includes Chat Messages, Private Messages, and Task Comments
