@@ -1,1 +1,1 @@
-###Displays connected user names 
+###Displays either connected or peer history user names 
