@@ -1,0 +1,1 @@
+###The Session Data Analyzer is responsible for taking in data sent from other devices and performing the correct operations with it according to the data type received
