@@ -1,0 +1,1 @@
+###The Session manager is responsible for managing all session and peer data. The session manager handles sessions as well as invites, peer history and sending data to peers. 
