@@ -1,0 +1,1 @@
+###The Comment Realm Model is similar to the Chat Realm Model, However, it is used to store comments rather than chat messages 
