@@ -1,0 +1,1 @@
+###An embedded view that holds a table of picture for the task
