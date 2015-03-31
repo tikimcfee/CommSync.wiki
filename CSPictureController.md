@@ -1,0 +1,1 @@
+###View that displays a single picture
