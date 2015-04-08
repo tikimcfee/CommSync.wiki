@@ -1,4 +1,4 @@
-###The CSPeerHistoryRealmModel holds the info of any peers for use with a peer history dictionary 
+###The CSUserRealmModel holds the info of any peers for use with a peer history dictionary 
 #Most likely will be changed to a general CSUserInfoRealmModel#
 
 ####-(instancetype) initWithMessage: NSData
